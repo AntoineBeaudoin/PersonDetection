@@ -82,5 +82,3 @@ python3 detect_trials.py
   }
 }
 ```
-
-Pour brancher votre véritable API plus tard, il vous suffira de modifier la constante `DEFAULT_API_URL` dans `api_client.py`.
